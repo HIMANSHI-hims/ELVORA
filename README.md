@@ -151,7 +151,7 @@ Replace the placeholder with your actual GitHub repository URL.
 3. Create the tables and constraints before inserting sample data.
 4. Configure the backend database connection using your Oracle credentials and service name.
 
-**Important:** Review scripts such as `reset_and_update.sql` before executing them, because reset scripts may modify or remove existing data.
+Important: Review scripts such as `reset_and_update.sql` before executing them, because reset scripts may modify or remove existing data.
 
 ### 3. Start the backend
 
