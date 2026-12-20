@@ -235,9 +235,6 @@ This project provides practical experience with:
 - Database-driven e-commerce workflows.
 - PL/SQL programming and data validation.
 
-## Team Members
-
-- **Himanshi Srivastava**
 
 ## Project Purpose
 
