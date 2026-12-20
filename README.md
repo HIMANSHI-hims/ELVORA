@@ -2,7 +2,7 @@
 
 ELVORA is a database-driven e-commerce application developed as a Database Management Systems (DBMS) project. It provides a platform for managing products, customers, orders, inventory, and payments through a web-based interface backed by an Oracle relational database.
 
-The project demonstrates the practical application of SQL, database design, integrity constraints, joins, subqueries, functions, views, and PL/SQL concepts in an e-commerce environment.
+The project demonstrates the practical application of SQL, database design, integrity constraints, joins, subqueries, functions, views and PL/SQL concepts in an e-commerce environment.
 
 ## Features
 
